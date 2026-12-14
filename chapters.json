@@ -1,0 +1,142 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Symbol Manipulation",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Basic List and Evaluation Operations",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Definitions, Conditions, and Scope",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Recursion, Mapping, and Loops",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Property Lists, Association Lists, and Arrays",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Anonymous Functions and Mapping",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Reading, Printing, and Symbol Handling",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Unevaluated Operands and Macro Expansion",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. List Storage, Reclamation, and Surgery",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Binary Image Examples",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Search Examples",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Examples from Mathematics",
+    "part": "Part I · Foundations"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. The Blocks World",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Programming Practice and Debugging",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Answering Questions About Goals",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Getting Functions from Data",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/17.md",
+    "title": "17. Matching Symbolic Structure and Proving Propositions",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/18.md",
+    "title": "18. Solving Domain Problems with Production Rules",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/19.md",
+    "title": "19. Running Augmented Transition Networks",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/20.md",
+    "title": "20. Compiling Augmented Transition Networks",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/21.md",
+    "title": "21. Generating Query Programs from Language",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/22.md",
+    "title": "22. Representing Knowledge with Frames",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/23.md",
+    "title": "23. Explaining Lisp with an Evaluator",
+    "part": "Part II · Applications"
+  },
+  {
+    "file": "docs/appendix-1.md",
+    "title": "Appendix 1. Interlisp as a Distinct Dialect",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-2.md",
+    "title": "Appendix 2. A Function Reference by Role",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-3.md",
+    "title": "Appendix 3. Working with a Maclisp System",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-4.md",
+    "title": "Appendix 4. Notes on Numeric and Binding Details",
+    "part": "Appendices"
+  }
+]
